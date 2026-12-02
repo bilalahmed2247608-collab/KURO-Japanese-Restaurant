@@ -1,0 +1,41 @@
+  <div class="modal-shell" id="cart-shell" hidden>
+    <button class="modal-backdrop" data-close="cart" aria-label="Close order"></button>
+    <section class="drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" id="cart-dialog" tabindex="-1">
+      <div class="drawer-heading"><div><p class="eyebrow">MADE FOR YOUR EVENING</p><h2 id="cart-title">Your order<span class="orange-dot">.</span></h2></div><button class="close-button" data-close="cart" aria-label="Close order">×</button></div>
+      <div class="cart-items" id="cart-items"></div>
+      <div id="cart-empty" class="cart-empty"><span lang="ja">一</span><h3>Start with something good.</h3><p>Find your favourite. Make an evening of it.</p><a class="text-button" href="menu.html">Explore the menu <span>↗</span></a></div>
+      <form id="order-form" class="order-form">
+        <fieldset class="pickup-options"><legend class="mono">PICKUP TIME</legend><div id="pickup-times" class="time-options"></div></fieldset>
+        <label class="field-label mono" for="order-name">NAME FOR THE ORDER</label><input id="order-name" name="name" type="text" placeholder="Your name" maxlength="60" autocomplete="given-name" required>
+        <div class="order-totals"><div><span>Subtotal</span><span id="subtotal">$0.00</span></div><div><span>Tax <span class="tax-rate">8.875%</span></span><span id="tax">$0.00</span></div><div class="total-line"><span>Total</span><span id="total">$0.00</span></div></div>
+        <button type="submit" class="orange-button checkout-button"><span>Place preview order</span><span aria-hidden="true">↗</span></button>
+        <p class="preview-note">Restaurant concept preview. No order is sent or payment collected.</p>
+      </form>
+    </section>
+  </div>
+
+  <div class="modal-shell centered-shell" id="confirmation-shell" hidden>
+    <button class="modal-backdrop" data-close="confirmation" aria-label="Back to menu"></button>
+    <section class="confirmation-panel" role="dialog" aria-modal="true" aria-labelledby="confirmation-title" tabindex="-1">
+      <div class="success-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="m11 20 6 6 13-14"/></svg></div>
+      <p class="eyebrow" id="confirmation-number">ORDER KURO-2342</p><h2 id="confirmation-title">Thanks, Alex.</h2><p id="confirmation-detail"></p>
+      <div class="order-track"><span class="active">PREVIEW SAVED</span><span>PREPARING</span><span>READY</span></div><div class="confirmation-items" id="confirmation-items"></div>
+      <button class="orange-button" data-close="confirmation">Continue exploring</button><p class="preview-note">This is a preview. No order has been sent to a restaurant.</p>
+    </section>
+  </div>
+
+  <div class="modal-shell centered-shell" id="reserve-shell" hidden>
+    <button class="modal-backdrop" data-close="reserve" aria-label="Close reservations"></button>
+    <section class="reservation-panel" role="dialog" aria-modal="true" aria-labelledby="reserve-title" tabindex="-1">
+      <button class="close-button" data-close="reserve" aria-label="Close reservations">×</button><p class="eyebrow">GOOD FOOD. GOOD COMPANY.</p><h2 id="reserve-title">Make an evening of it.</h2><p class="panel-intro">A seat at the table. A moment to slow down.</p>
+      <form id="reservation-form"><div class="form-row"><div><label class="field-label mono" for="reserve-date">DATE</label><input type="date" id="reserve-date" required></div><div><label class="field-label mono" for="reserve-guests">GUESTS</label><select id="reserve-guests"><option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option></select></div></div><label class="field-label mono" for="reserve-time">YOUR EVENING BEGINS AT</label><select id="reserve-time"><option>5:00 PM</option><option>5:30 PM</option><option>6:00 PM</option><option>6:30 PM</option><option selected>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option></select><label class="field-label mono" for="reserve-name">YOUR NAME</label><input id="reserve-name" type="text" placeholder="Your name" autocomplete="name" required maxlength="80"><label class="field-label mono" for="reserve-email">EMAIL ADDRESS</label><input id="reserve-email" type="email" placeholder="you@example.com" autocomplete="email" required maxlength="150"><button class="orange-button checkout-button" type="submit">Preview reservation <span aria-hidden="true">↗</span></button><p class="preview-note">Concept restaurant. Your reservation is a preview and is not sent.</p></form>
+      <div id="reservation-success" hidden><div class="reservation-success-mark">✓</div><h3>There’s a place for you.</h3><p id="reservation-summary"></p><p class="preview-note">Reservation preview saved. No booking has been made.</p><button class="orange-button" data-close="reserve">Continue exploring</button></div>
+    </section>
+  </div>
+
+  <div class="modal-shell centered-shell" id="allergens-shell" hidden>
+    <button class="modal-backdrop" data-close="allergens" aria-label="Close allergen note"></button><section class="allergens-panel" role="dialog" aria-modal="true" aria-labelledby="allergens-title" tabindex="-1"><button class="close-button" data-close="allergens" aria-label="Close allergen note">×</button><p class="eyebrow">BEFORE YOU ORDER</p><h2 id="allergens-title">A note on allergens.</h2><p>Our sample menu includes fish, shellfish, soy, sesame, wheat, eggs and dairy. Some dishes contain raw or lightly cooked ingredients.</p><p>This is a restaurant concept. The ingredient descriptions are illustrative and cannot be used to assess dietary safety. For a real visit, ask the restaurant directly about ingredients and cross-contact.</p><button class="text-button" data-close="allergens">Back to the menu <span>↗</span></button></section>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div class="sr-only" id="dish-announcement" aria-live="polite" aria-atomic="true"></div>

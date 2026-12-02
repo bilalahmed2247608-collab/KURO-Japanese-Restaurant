@@ -1,0 +1,34 @@
+  <main id="menu-view" class="menu-view" data-page-content>
+    <section class="menu-stage" aria-label="Signature menu">
+      <div class="dish-copy">
+        <div class="dish-pagination mono"><span id="dish-number">01</span><span class="pagination-line"></span><span class="muted">06</span></div>
+        <div id="copy-content">
+          <p class="eyebrow" id="dish-category">SIGNATURE</p>
+          <h1 id="dish-title" tabindex="-1">Wagyu<br>Tataki</h1>
+          <p class="japanese-title" id="dish-japanese" lang="ja">和牛のたたき</p>
+          <p class="dish-description" id="dish-description">A quick sear, a cool center. A5 wagyu, shaved black truffle and a bright, citrus ponzu.</p>
+          <div class="dish-purchase"><span class="dish-price" id="dish-price">$38.00</span><button class="orange-button add-button" id="add-order" data-add-dish="wagyu"><span data-add-label>Add to order</span><span class="plus" aria-hidden="true">+</span></button></div>
+        </div>
+        <p class="interaction-hint mono"><span class="desktop-hint">HOVER THE PLATE<span class="hint-dot">·</span>SCROLL FOR THE NEXT DISH</span><span class="mobile-hint">TAP FOR INGREDIENTS<span class="hint-dot">·</span>SWIPE FOR THE NEXT DISH</span></p>
+      </div>
+
+      <div class="plate-field" id="plate-field">
+        <div class="plate-aura" aria-hidden="true"></div>
+        <button class="plate-button" id="plate-button" aria-label="Discover the ingredients in Wagyu Tataki" aria-pressed="false">
+          <span class="plate-tilt" id="plate-tilt"><span class="plate-motion" id="plate-motion"></span></span>
+        </button>
+        <div class="ingredient-map" id="ingredient-map" aria-hidden="true"></div>
+        <span class="plate-caption mono" id="plate-caption">THOUGHTFULLY SOURCED. SIMPLY SERVED.</span>
+      </div>
+
+      <aside class="dish-navigation" aria-label="Choose a dish"><div id="dish-list"></div></aside>
+    </section>
+
+    <div class="bottom-controls">
+      <span class="bottom-note mono">SEASONAL INGREDIENTS. JAPANESE SOUL.</span>
+      <div class="carousel-controls" aria-label="Dish navigation"><button class="round-button" id="previous-dish" aria-label="Previous dish"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 7-5 5 5 5"/></svg></button><button class="round-button" id="next-dish" aria-label="Next dish"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 7 5 5-5 5"/></svg></button></div>
+      <button class="allergens-link mono" id="allergens-button">A NOTE ON ALLERGENS <span>↗</span></button>
+    </div>
+    <div class="menu-progress" aria-hidden="true"><span id="menu-progress"></span></div>
+  </main>
+
